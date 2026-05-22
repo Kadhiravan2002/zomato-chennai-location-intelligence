@@ -1,5 +1,9 @@
 # AI-Based Restaurant Location Intelligence System
 
+## Live Demo
+
+[Open Live App](https://zomato-chennai-location-intelligence-ius8akxkinzno2xtpgcey4.streamlit.app/)
+
 > **Production-style Data Science project** for restaurant businesses planning to open in **Chennai, India**. Uses machine learning, clustering, geospatial analysis, and interactive business intelligence to recommend optimal locations.
 
 ![Python](https://img.shields.io/badge/Python-3.9+-blue)
