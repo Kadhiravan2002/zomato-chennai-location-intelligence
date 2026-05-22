@@ -1,0 +1,23 @@
+{
+  "total_restaurants": 11341,
+  "total_areas": 249,
+  "model_metrics": {
+    "mae": 0.3184,
+    "rmse": 0.4489,
+    "r2": 0.1161,
+    "train_samples": 9072,
+    "test_samples": 2269
+  },
+  "top_areas": [
+    "The Westin Chennai, Velachery",
+    "Hilton Chennai, Guindy",
+    "Kipling, East Coast Road (ECR)",
+    "Novotel Chennai, OMR",
+    "GLM Meridian Hotel, T. Nagar",
+    "IBIS Chennai, OMR",
+    "Sathyam Cinemas Complex, Royapettah",
+    "Hotel Bhimaas, Vadapalani",
+    "Days Hotel, Old Mahabalipuram Road (OMR)",
+    "Grand by GRT Hotels"
+  ]
+}

@@ -1,0 +1,250 @@
+area,hotspot_ratio,low_competition_ratio,unique_dbscan_clusters
+Abhiramapuram,1.0,0.0,1
+"Abu Sarovar Portico, Egmore",1.0,0.0,1
+Adambakkam,1.0,0.0,25
+Adyar,1.0,0.0,42
+Akkarai,1.0,0.0,5
+Alandur,1.0,0.0,10
+"Aloft Chennai, Sholinganallur",1.0,0.0,1
+Alwarpet,1.0,0.0,26
+"Ambassador Pallava, Egmore",1.0,0.0,1
+Ambattur,1.0,0.0,51
+"Ambica Empire, Vadapalani",1.0,0.0,1
+"Ambit IT Park, Ambattur",1.0,0.0,6
+Aminijikarai,1.0,0.0,16
+"Ampa Skywalk Mall, Aminijikarai",1.0,0.0,4
+Anna Nagar East,1.0,0.0,41
+Anna Nagar West,1.0,0.0,39
+Anna Salai,1.0,0.0,11
+Arumbakkam,1.0,0.0,20
+"Ascendas IT Park, Taramani",1.0,0.0,7
+Ashok Nagar,1.0,0.0,36
+Avadi,1.0,0.0,21
+"BKR Grand Hotel, T. Nagar",1.0,0.0,1
+"Benzz Park, T. Nagar",1.0,0.0,1
+Besant Nagar,1.0,0.0,25
+"Chariot Beach Resort, East Coast Road (ECR)",1.0,0.0,1
+Chengalpattu,1.0,0.0,19
+"Chennai Citi Centre, Mylapore",1.0,0.0,5
+"Chennai Food Town, Thuraipakkam",1.0,0.0,1
+Chetpet,1.0,0.0,13
+Choolaimedu,1.0,0.0,18
+Chromepet,1.0,0.0,33
+Citadines,1.0,0.0,1
+"Clarion Hotel, Mylapore",1.0,0.0,1
+"Courtyard by Marriott, Teynampet",1.0,0.0,1
+"Crowne Plaza Chennai Adyar Park, Alwarpet",1.0,0.0,1
+"DLF IT Park, Ramapuram",1.0,0.0,2
+"Dash@OMR, Old Mahabalipuram Road (OMR)",1.0,0.0,1
+"Days Hotel, Old Mahabalipuram Road (OMR)",1.0,0.0,1
+"Deccan Plaza, Royapettah",1.0,0.0,1
+"E Hotel, Royapettah",1.0,0.0,1
+East Coast Road (ECR),1.0,0.0,6
+"Eat And Pack, Ambattur",1.0,0.0,1
+Egatoor,1.0,0.0,16
+Egmore,1.0,0.0,31
+Ekkaduthangal,1.0,0.0,22
+"Express Avenue Mall,Royapettah",1.0,0.0,12
+"Feathers, A Radha Hotel",0.0,1.0,0
+Foodies Kitchen,1.0,0.0,1
+"Forum Vijaya Mall, Vadapalani",1.0,0.0,14
+"Four Points by Sheraton, East Coast Road (ECR)",1.0,0.0,1
+"GLM Meridian Hotel, T. Nagar",1.0,0.0,1
+GST Road,1.0,0.0,34
+George Town,1.0,0.0,7
+"Gokulam Park Hotel, Ashok Nagar",1.0,0.0,1
+Gopalapuram,1.0,0.0,9
+"Grand Residence Hotel, Porur",1.0,0.0,1
+Grand by GRT Hotels,1.0,0.0,1
+"Green Meadows Resorts, Palavakkam",1.0,0.0,1
+"Green Park Hotel, Vadapalani",1.0,0.0,1
+Guindy,1.0,0.0,12
+"Hablis Hotel, Guindy",1.0,0.0,1
+"Harrisons Hotel, Nungambakkam",1.0,0.0,1
+"Hilton Chennai, Guindy",1.0,0.0,1
+Holiday Inn Chennai OMR IT Expressway,1.0,0.0,1
+"Hotel Anitha Towers, Triplicane",1.0,0.0,1
+"Hotel Beverly, Kilpauk",1.0,0.0,1
+"Hotel Bhimaas, Vadapalani",1.0,0.0,2
+"Hotel Blue Diamond, Kilpauk",1.0,0.0,1
+"Hotel Blue Nile, Pallavaram",1.0,0.0,1
+"Hotel Centre Point, Sholinganallur",1.0,0.0,1
+"Hotel Chennai Deluxe, Koyambedu",1.0,0.0,2
+"Hotel Fortel, Egmore",1.0,0.0,1
+"Hotel Goutham Manor, Nungambakkam",1.0,0.0,1
+"Hotel Mamallaa Heritage, East Coast Road (ECR)",1.0,0.0,1
+"Hotel Manhattan, Mylapore",1.0,0.0,1
+"Hotel Marina Inn, Egmore",1.0,0.0,1
+"Hotel Maris, Gopalapuram",1.0,0.0,1
+"Hotel Maurya International, Vadapalani",1.0,0.0,1
+"Hotel Mount Heera, Alandur",1.0,0.0,1
+"Hotel NRS Sakithyan, T. Nagar",1.0,0.0,1
+"Hotel Palmgrove, Nungambakkam",1.0,0.0,1
+"Hotel Park Elanza, Nungambakkam",1.0,0.0,1
+"Hotel Peninsula, T. Nagar",1.0,0.0,1
+"Hotel Poigai, Arumbakkam",1.0,0.0,1
+"Hotel Raj Palace, T. Nagar",1.0,0.0,1
+"Hotel Rajpark, Alwarpet",1.0,0.0,1
+"Hotel Ranjith, Nungambakkam",1.0,0.0,1
+"Hotel Regenta Central RS, Navallur",1.0,0.0,1
+"Hotel Royal Regency, Vepery",1.0,0.0,1
+"Hotel SRR Grand, Vandalur",1.0,0.0,1
+"Hotel Shelter, Mylapore",1.0,0.0,1
+"Hotel Sudhara, T. Nagar",1.0,0.0,1
+"Hotel Vee Yes, Egmore",1.0,0.0,1
+"Hotel Victoria, Egmore",1.0,0.0,1
+"Hyatt Regency, Teynampet",1.0,0.0,1
+"IBIS Chennai, OMR",1.0,0.0,1
+"IBIS Hotel, Old Mahabalipuram Road (OMR)",1.0,0.0,1
+"ITC Grand Chola, Guindy",1.0,0.0,1
+"Ideal Beach Resort, East Coast Road (ECR)",1.0,0.0,1
+Injambakkam,1.0,0.0,9
+"Ispahani Centre, Nungambakkam",1.0,0.0,1
+"JP Hotel, Koyambedu",1.0,0.0,1
+"Jaag Hotels, T.Nagar",1.0,0.0,1
+"Jade Resorts, East Coast Road (ECR)",1.0,0.0,1
+K.K. Nagar,1.0,0.0,31
+Kanathur,1.0,0.0,4
+Kanchipuram District,1.0,0.0,21
+Karapakkam,1.0,0.0,19
+Kelambakkam,1.0,0.0,8
+"Keys Hotel, Thiruvanmiyur",1.0,0.0,1
+Kilpauk,1.0,0.0,38
+"Kipling, East Coast Road (ECR)",1.0,0.0,1
+Kodambakkam,1.0,0.0,29
+Kolathur,1.0,0.0,18
+"Kora Food Street, Anna Nagar West",1.0,0.0,2
+Kottivakkam,1.0,0.0,15
+Kotturpuram,1.0,0.0,7
+Kovalam,1.0,0.0,2
+Koyambedu,1.0,0.0,14
+"La Woods Hotel, Thousand Lights",1.0,0.0,1
+"Le Royal Meridien, St. Thomas Mount",1.0,0.0,1
+"Lemon Tree Hotel, Guindy",1.0,0.0,1
+"Lemon Tree Shimona, Ramapuram",1.0,0.0,1
+"Liberty Park Hotel, Kodambakkam",1.0,0.0,1
+MRC Nagar,1.0,0.0,4
+Madhavaram,1.0,0.0,12
+Madipakkam,1.0,0.0,33
+Maduravoyal,1.0,0.0,17
+Mahabalipuram,1.0,0.0,1
+"Mahindra World City, Chengalpattu",1.0,0.0,4
+Mandaveli,1.0,0.0,16
+"Massbunk Complex, Purasavakkam",1.0,0.0,1
+"Mayajaal Multiplex, Kanathur",1.0,0.0,3
+Medavakkam,1.0,0.0,43
+Meenambakkam,1.0,0.0,8
+Mogappair,1.0,0.0,36
+Muttukadu,1.0,0.0,2
+Mylapore,1.0,0.0,35
+Nandanam,1.0,0.0,13
+Nanganallur,1.0,0.0,22
+Navallur,1.0,0.0,23
+"Nayagara Hotels, Kodambakkam",1.0,0.0,1
+Neelangarai,1.0,0.0,13
+"New Woodlands Hotel, Mylapore",1.0,0.0,1
+Novotel Chennai Sipcot,1.0,0.0,1
+"Novotel Chennai, Nandanam",1.0,0.0,1
+"Novotel Chennai, OMR",1.0,0.0,1
+Nungambakkam,1.0,0.0,34
+"OMR Food Street, Ambattur",1.0,0.0,5
+"OMR Food Street, Guduvancheri",1.0,0.0,6
+"OMR Food Street, Injambakkam",1.0,0.0,3
+"OMR Food Street, Kandanchavadi",1.0,0.0,4
+"OMR Food Street, Navallur",1.0,0.0,10
+"OMR Food Street, Perumbakkam",0.0,1.0,0
+"OMR Food Street,Thuraipakkam",1.0,0.0,2
+Okkiyampet,1.0,0.0,8
+Old Mahabalipuram Road (OMR),1.0,0.0,14
+Oragadam,0.25,0.75,1
+"Paati Veedu, T.Nagar",1.0,0.0,1
+Padur,1.0,0.0,16
+Palavakkam,1.0,0.0,21
+Pallavaram,1.0,0.0,29
+Pallikaranai,1.0,0.0,19
+"Park Plaza OMR, Thuraipakkam",1.0,0.0,1
+Park Town,1.0,0.0,3
+Parrys,1.0,0.0,14
+Perambur,1.0,0.0,40
+Perungudi,1.0,0.0,38
+"Phoenix Market City, Velachery",1.0,0.0,13
+Poonamalle,1.0,0.0,31
+Porur,1.0,0.0,49
+Potheri,1.0,0.0,20
+Purasavakkam,1.0,0.0,32
+"Quality Inn Sabari, T. Nagar",1.0,0.0,1
+RA Puram,1.0,0.0,7
+RK Salai (Cathedral Road),1.0,0.0,2
+"RMZ Millenia Business Park, Old Mahabalipuram Road (OMR)",1.0,0.0,1
+"Radisson Blu, Egmore",1.0,0.0,1
+"Radisson Blu, GST Road",1.0,0.0,1
+"Ramada Plaza, Guindy",1.0,0.0,1
+"Ramada, Egmore",1.0,0.0,1
+Ramapuram,1.0,0.0,38
+Red Hills,1.0,0.0,12
+Royapettah,1.0,0.0,17
+Royapuram,1.0,0.0,13
+"SKLS Galaxy Mall, Redhills",0.0,1.0,0
+"Saaral Residency, Mogappair",1.0,0.0,1
+Saidapet,1.0,0.0,14
+Saligramam,1.0,0.0,17
+Santhome,1.0,0.0,12
+"Sathyam Cinemas Complex, Royapettah",1.0,0.0,1
+Selaiyur,1.0,0.0,41
+Semmancheri,1.0,0.0,8
+Shenoy Nagar,1.0,0.0,6
+Sholinganallur,0.9936708860759493,0.006329113924050633,18
+Somerset Greenways,1.0,0.0,1
+"Southern Residency Hotel, OMR",1.0,0.0,1
+Sowcarpet,1.0,0.0,9
+"Spectrum The Grand Venus Mall, Perambur",1.0,0.0,2
+"Spencer Plaza Mall, Thousand Lights",1.0,0.0,5
+St. Thomas Mount,1.0,0.0,5
+T. Nagar,1.0,0.0,40
+"TNHB Complex, Adyar",1.0,0.0,1
+"TNHB Complex, Besant Nagar",1.0,0.0,2
+"Taj Club House, Thousand Lights",1.0,0.0,1
+"Taj Coromandel, Nungambakkam",1.0,0.0,1
+Tambaram,1.0,0.0,35
+Taramani,1.0,0.0,18
+Teynampet,1.0,0.0,20
+"The Accord Metropolitan, T. Nagar",1.0,0.0,1
+"The Checkers Hotel, Saidapet",1.0,0.0,1
+"The Grand Mall, Velachery",1.0,0.0,8
+"The Hotel Royal Plaza, Koyambedu",1.0,0.0,1
+"The Kings Hotel, Egmore",1.0,0.0,1
+"The Leela Palace, MRC Nagar",1.0,0.0,1
+"The Park, Nungambakkam",1.0,0.0,1
+"The Pride Hotel, Kilpauk",1.0,0.0,1
+"The Raintree, Alwarpet",1.0,0.0,1
+"The Raintree, Teynampet",1.0,0.0,1
+"The Residency, T. Nagar",1.0,0.0,1
+"The Savera Hotel, RK Salai (Cathedral Road)",1.0,0.0,1
+The Slate,1.0,0.0,1
+"The Spring Hotel, Nungambakkam",1.0,0.0,1
+"The Vijay Park Hotel, Arumbakkam",1.0,0.0,1
+"The Westin Chennai, Velachery",1.0,0.0,1
+Thiruvallur,1.0,0.0,16
+Thiruvanmiyur,1.0,0.0,24
+Thousand Lights,1.0,0.0,15
+Thuraipakkam,1.0,0.0,47
+Tiruvottiyur,1.0,0.0,6
+"Trident, GST Road",1.0,0.0,1
+Triplicane,1.0,0.0,28
+Turyaa Chennai,1.0,0.0,1
+V7 Hotel,0.0,1.0,0
+"VR Mall, Anna Nagar",1.0,0.0,17
+Vadapalani,1.0,0.0,28
+Valasaravakkam,1.0,0.0,26
+Vandalur,1.0,0.0,9
+Velachery,1.0,0.0,48
+Vepery,1.0,0.0,12
+"Vestin Park Hotel, Egmore",1.0,0.0,1
+Vettuvankeni,1.0,0.0,6
+Virugambakkam,1.0,0.0,18
+"Vivanta Chennai, IT Expressway, Sholinganallur",1.0,0.0,1
+"Vivira Mall, Navallur",1.0,0.0,1
+Washermenpet,1.0,0.0,27
+"WelcomHotel, RK Salai (Cathedral Road)",1.0,0.0,1
+West Mambalam,1.0,0.0,18
+"Zone by The Park, Pallikaranai",1.0,0.0,1

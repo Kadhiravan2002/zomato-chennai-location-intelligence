@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# Outputs (keep structure, ignore large generated)
+outputs/maps/*.html
+outputs/figures/*.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# CatBoost
+catboost_info/

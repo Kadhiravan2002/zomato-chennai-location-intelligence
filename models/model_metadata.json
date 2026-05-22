@@ -1,0 +1,31 @@
+{
+  "model_type": "CatBoostRegressor",
+  "target": "dining_rating",
+  "categorical_features": [
+    "area",
+    "primary_cuisine",
+    "category",
+    "market_maturity"
+  ],
+  "numeric_features": [
+    "feature_count",
+    "has_delivery",
+    "has_parking",
+    "restaurant_count_per_area",
+    "avg_area_rating",
+    "competition_density",
+    "premium_restaurant_ratio",
+    "cuisine_diversity",
+    "demand_score",
+    "area_success_score",
+    "cuisine_popularity_score",
+    "cuisine_popularity_score_row"
+  ],
+  "metrics": {
+    "mae": 0.3184,
+    "rmse": 0.4489,
+    "r2": 0.1161,
+    "train_samples": 9072,
+    "test_samples": 2269
+  }
+}

@@ -1,0 +1,14 @@
+# AI-Based Restaurant Location Intelligence System
+pandas>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+plotly>=5.18.0
+seaborn>=0.13.0
+scikit-learn>=1.3.0
+catboost>=1.2.0
+xgboost>=2.0.0
+folium>=0.15.0
+geopy>=2.4.0
+streamlit>=1.29.0
+openpyxl>=3.1.0
+joblib>=1.3.0
